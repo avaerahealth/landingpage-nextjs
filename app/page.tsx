@@ -43,7 +43,7 @@ function Hero() {
             making care easy and convenient.
           </p>
           <div className="mt-12 flex flex-col gap-x-6 gap-y-4 sm:flex-row">
-            <Button href="#">Partner with us</Button>
+            <Button href="mailto:tryavaera@gmail.com">Partner with us</Button>
           </div>
         </div>
       </Container>

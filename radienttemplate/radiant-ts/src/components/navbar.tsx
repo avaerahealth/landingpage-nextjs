@@ -7,8 +7,8 @@ import {
 } from '@headlessui/react'
 import { Bars2Icon } from '@heroicons/react/24/solid'
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import { Link } from './link'
-import { Logo } from './logo'
 import { PlusGrid, PlusGridItem, PlusGridRow } from './plus-grid'
 
 const links = [
@@ -79,11 +79,18 @@ export function Navbar({ banner }: { banner?: React.ReactNode }) {
   return (
     <Disclosure as="header" className="pt-12 sm:pt-16">
       <PlusGrid>
-        <PlusGridRow className="relative flex justify-between">
+        <PlusGridRow className="relative flex items-center justify-between">
           <div className="relative flex gap-6">
             <PlusGridItem className="py-3">
               <Link href="/" title="Home">
-                <Logo className="h-9" />
+                <Image
+                  src="/logo/AvaeraLogo.png"
+                  alt="Avaera Health"
+                  width={470}
+                  height={473}
+                  priority
+                  className="h-24 w-auto"
+                />
               </Link>
             </PlusGridItem>
             {banner && (
@@ -91,6 +98,11 @@ export function Navbar({ banner }: { banner?: React.ReactNode }) {
                 {banner}
               </div>
             )}
+          </div>
+          <div className="pointer-events-none absolute inset-x-0 flex justify-center px-24">
+            <div className="truncate py-3 text-center text-xl font-semibold tracking-tight text-gray-950 sm:text-2xl md:text-3xl">
+              Avaera Health
+            </div>
           </div>
           <DesktopNav />
           <MobileNavButton />
