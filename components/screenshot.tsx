@@ -1,0 +1,1 @@
+export { Screenshot } from '@/radienttemplate/radiant-ts/src/components/screenshot'

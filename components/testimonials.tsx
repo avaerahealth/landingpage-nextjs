@@ -1,0 +1,1 @@
+export { Testimonials } from '@/radienttemplate/radiant-ts/src/components/testimonials'

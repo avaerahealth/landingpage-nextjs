@@ -1,0 +1,1 @@
+export { Footer } from '@/radienttemplate/radiant-ts/src/components/footer'

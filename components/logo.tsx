@@ -1,0 +1,1 @@
+export { Logo, Mark } from '@/radienttemplate/radiant-ts/src/components/logo'
