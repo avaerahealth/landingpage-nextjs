@@ -1,1 +1,1 @@
-export { LinkedAvatars } from '@/radienttemplate/radiant-ts/src/components/linked-avatars'
+export { LinkedAvatars } from '../radienttemplate/radiant-ts/src/components/linked-avatars'

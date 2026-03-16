@@ -1,1 +1,1 @@
-export { Button } from '@/radienttemplate/radiant-ts/src/components/button'
+export { Button } from '../radienttemplate/radiant-ts/src/components/button'

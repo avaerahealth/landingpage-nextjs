@@ -1,1 +1,1 @@
-export { Link } from '@/radienttemplate/radiant-ts/src/components/link'
+export { Link } from '../radienttemplate/radiant-ts/src/components/link'

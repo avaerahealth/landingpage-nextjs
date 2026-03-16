@@ -1,1 +1,1 @@
-export { Container } from '@/radienttemplate/radiant-ts/src/components/container'
+export { Container } from '../radienttemplate/radiant-ts/src/components/container'

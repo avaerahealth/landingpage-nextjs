@@ -1,1 +1,1 @@
-export { LogoCloud } from '@/radienttemplate/radiant-ts/src/components/logo-cloud'
+export { LogoCloud } from '../radienttemplate/radiant-ts/src/components/logo-cloud'

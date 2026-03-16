@@ -1,1 +1,1 @@
-export { BentoCard } from '@/radienttemplate/radiant-ts/src/components/bento-card'
+export { BentoCard } from '../radienttemplate/radiant-ts/src/components/bento-card'

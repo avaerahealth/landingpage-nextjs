@@ -1,1 +1,1 @@
-export { Keyboard } from '@/radienttemplate/radiant-ts/src/components/keyboard'
+export { Keyboard } from '../radienttemplate/radiant-ts/src/components/keyboard'

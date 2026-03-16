@@ -1,1 +1,1 @@
-export { Navbar } from '@/radienttemplate/radiant-ts/src/components/navbar'
+export { Navbar } from '../radienttemplate/radiant-ts/src/components/navbar'

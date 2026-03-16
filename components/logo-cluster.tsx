@@ -1,1 +1,1 @@
-export { LogoCluster } from '@/radienttemplate/radiant-ts/src/components/logo-cluster'
+export { LogoCluster } from '../radienttemplate/radiant-ts/src/components/logo-cluster'

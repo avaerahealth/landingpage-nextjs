@@ -1,1 +1,1 @@
-export { AnimatedNumber } from '@/radienttemplate/radiant-ts/src/components/animated-number'
+export { AnimatedNumber } from '../radienttemplate/radiant-ts/src/components/animated-number'
