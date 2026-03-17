@@ -30,14 +30,14 @@ function WellnessImage({
 function Hero() {
   return (
     <div className="relative">
-      <Gradient className="absolute inset-2 bottom-0 rounded-4xl ring-1 ring-black/5 ring-inset" />
+      <Gradient className="absolute inset-2 bottom-0 rounded-4xl ring-1 ring-[#2F6F91]/10 ring-inset" />
       <Container className="relative">
         <Navbar />
         <div className="pt-16 pb-24 sm:pt-24 sm:pb-32 md:pt-32 md:pb-48">
-          <h1 className="font-display text-6xl/[0.9] font-medium tracking-tight text-balance text-gray-950 sm:text-8xl/[0.8] md:text-9xl/[0.8]">
+          <h1 className="font-display text-6xl/[0.9] font-medium tracking-tight text-balance text-[#1F3342] sm:text-8xl/[0.8] md:text-9xl/[0.8]">
             Preventive healthcare for your residents
           </h1>
-          <p className="mt-8 max-w-3xl text-xl/7 font-medium text-gray-950/75 sm:text-2xl/8">
+          <p className="mt-8 max-w-3xl text-xl/7 font-medium text-[#1F3342]/80 sm:text-2xl/8">
             We partner with senior communities to provide on-site Medicare
             Annual Wellness Visits, helping residents stay healthier while
             making care easy and convenient.
@@ -53,7 +53,7 @@ function Hero() {
 
 function WellnessVisitSection() {
   return (
-    <section className="bg-linear-to-b from-white to-gray-50 py-32">
+    <section className="bg-linear-to-b from-[#FBFCFD] to-[#F7F3EE] py-32">
       <Container>
         <Subheading>Medicare Annual Wellness Visits</Subheading>
         <Heading as="h2" className="max-w-3xl">
@@ -148,7 +148,7 @@ function WellnessVisitSection() {
 
 function CommunityPartnershipSection() {
   return (
-    <section className="py-32">
+    <section className="bg-[#FBFCFD] py-32">
       <Container>
         <Subheading>Community partnerships</Subheading>
         <Heading as="h2" className="mt-2 max-w-4xl">
@@ -200,17 +200,17 @@ function CommunityPartnershipSection() {
 
 function GetStartedSection() {
   return (
-    <section className="mx-2 mt-2 rounded-4xl bg-gray-900 py-32">
+    <section className="mx-2 mt-2 rounded-4xl bg-[#1F3342] py-32">
       <Container>
         <Heading as="h2" dark className="max-w-4xl">
           Bring preventive care directly to your community
         </Heading>
-        <p className="mt-6 max-w-3xl text-lg/8 text-gray-300">
+        <p className="mt-6 max-w-3xl text-lg/8 text-[#EAF4FA]">
           Avaera Health provides on-site Medicare Annual Wellness Visits for
           senior living communities. We coordinate the visits, provide licensed
           physicians, and work directly with residents.
         </p>
-        <p className="mt-6 max-w-3xl text-lg/8 text-gray-300">
+        <p className="mt-6 max-w-3xl text-lg/8 text-[#EAF4FA]">
           All services are covered by Medicare and provided at no cost to the
           community or eligible residents.
         </p>

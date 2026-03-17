@@ -5,22 +5,22 @@ import { Link } from './link'
 const variants = {
   primary: clsx(
     'inline-flex items-center justify-center px-4 py-[calc(--spacing(2)-1px)]',
-    'rounded-full border border-transparent bg-gray-950 shadow-md',
+    'rounded-full border border-transparent bg-[#2F6F91] shadow-md',
     'text-base font-medium whitespace-nowrap text-white',
-    'data-disabled:bg-gray-950 data-disabled:opacity-40 data-hover:bg-gray-800',
+    'data-disabled:bg-[#2F6F91] data-disabled:opacity-40 data-hover:bg-[#285F7C]',
   ),
   secondary: clsx(
     'relative inline-flex items-center justify-center px-4 py-[calc(--spacing(2)-1px)]',
-    'rounded-full border border-transparent bg-white/15 shadow-md ring-1 ring-[#D15052]/15',
+    'rounded-full border border-transparent bg-[#F7F3EE] shadow-md ring-1 ring-[#8FAF9D]/30',
     'after:absolute after:inset-0 after:rounded-full after:shadow-[inset_0_0_2px_1px_#ffffff4d]',
-    'text-base font-medium whitespace-nowrap text-gray-950',
-    'data-disabled:bg-white/15 data-disabled:opacity-40 data-hover:bg-white/20',
+    'text-base font-medium whitespace-nowrap text-[#1F3342]',
+    'data-disabled:bg-[#F7F3EE] data-disabled:opacity-40 data-hover:bg-[#F2ECE4]',
   ),
   outline: clsx(
     'inline-flex items-center justify-center px-2 py-[calc(--spacing(1.5)-1px)]',
-    'rounded-lg border border-transparent shadow-sm ring-1 ring-black/10',
-    'text-sm font-medium whitespace-nowrap text-gray-950',
-    'data-disabled:bg-transparent data-disabled:opacity-40 data-hover:bg-gray-50',
+    'rounded-lg border border-transparent shadow-sm ring-1 ring-[#2F6F91]/15',
+    'text-sm font-medium whitespace-nowrap text-[#1F3342]',
+    'data-disabled:bg-transparent data-disabled:opacity-40 data-hover:bg-[#EAF4FA]',
   ),
 }
 

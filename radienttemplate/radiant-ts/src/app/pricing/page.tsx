@@ -396,7 +396,7 @@ function Testimonial() {
               <figcaption className="mt-auto">
                 <p className="text-sm/6 font-medium text-white">Tina Yards</p>
                 <p className="text-sm/6 font-medium">
-                  <span className="bg-linear-to-r from-[#fff1be] from-28% via-[#ee87cb] via-70% to-[#b060ff] bg-clip-text text-transparent">
+                  <span className="bg-linear-to-r from-[#F4F8FB] from-28% via-[#EAF4FA] via-70% to-[#DDECF7] bg-clip-text text-transparent">
                     VP of Sales, Protocol
                   </span>
                 </p>
