@@ -152,7 +152,7 @@ function Team() {
           <div className="aspect-3/2 overflow-hidden rounded-xl shadow-xl outline-1 -outline-offset-1 outline-black/10">
             <img
               alt=""
-              src="/company/5.jpg"
+              src="/company/5.png"
               className="block size-full object-cover"
             />
           </div>
